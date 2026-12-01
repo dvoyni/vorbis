@@ -1,3 +1,3 @@
-module github.com/jfreymuth/vorbis
+module github.com/dvoyni/vorbis
 
 go 1.15
